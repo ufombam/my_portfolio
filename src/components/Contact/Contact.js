@@ -15,7 +15,7 @@ const Contact = forwardRef(({ x }, ref) => {
     const handleChange = e =>
         setState({...state, [e.target.name]: e.target.value })
 
-    const handleSubmit = async (e) => {
+    const handleSubmit = (e) => {
         //e.preventDefault();
         setStatus("Sending...")
         // const { name, email, message } = e.target.elements;
@@ -35,6 +35,7 @@ const Contact = forwardRef(({ x }, ref) => {
             })
             .catch(error => alert(error));
             
+            setStatus("Submit")
             e.preventDefault();
         };
 
