@@ -7,8 +7,8 @@
 }
 
 .box-size {
-    max-width: 38vw;
-    min-width: 38vw;
+    max-width: 50vw;
+    min-width: 50vw;
     min-height: 30vh;
     max-height: 50vh;
 }

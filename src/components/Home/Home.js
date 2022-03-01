@@ -32,7 +32,7 @@ const Home = forwardRef(({ toAbout, toProjects, toBlog, toContact },ref)  => {
           <h2 className="f4 fw3 white mt0">Fullstack Developer</h2>
         </div>
       </article>
-        <a onClick={toContact} className="App f9 link dim br-pill ba ph3 pv2 mb2 dib white w-25 grow h2.5" href="#0">Get in touch</a>
+        <a onClick={toContact} className="App f9 link dim br-pill ba ph3 pv2 mb2 dib white w-50 grow h2.5" href="#0">Get in touch</a>
     </div>
     </>
   );

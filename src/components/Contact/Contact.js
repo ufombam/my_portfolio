@@ -51,15 +51,15 @@ const Contact = forwardRef(({ x }, ref) => {
                     <fieldset id="contact" className="ba b--transparent ph0 mh0">
                         <div className="mt3">
                             <label className="db f1 white fw4 lh-copy f6" htmlFor="name">Name</label>
-                            <input className="pa2 input-reset ba bg-transparent white w-40" type="text" onChange={handleChange} name="name" id="name" value={state.name} placeholder='Chris Morgan' required></input>
+                            <input className="pa2 input-reset ba bg-transparent white w-60" type="text" onChange={handleChange} name="name" id="name" value={state.name} placeholder='Chris Morgan' required></input>
                         </div>
                         <div className="mt3">
                             <label className="db f1 white fw4 lh-copy f6" htmlFor="email">Email address</label>
-                            <input className="pa2 input-reset ba bg-transparent white w-40" type="email" name="email" id="email" placeholder='chris@xmail.com' value={state.email} onChange={handleChange} required></input>
+                            <input className="pa2 input-reset ba bg-transparent white w-60" type="email" name="email" id="email" placeholder='chris@xmail.com' value={state.email} onChange={handleChange} required></input>
                         </div>
                         <div className="mt3">
                             <label className="db b white fw4 lh-copy f6" htmlFor="message">Message</label>
-                            <textarea className="b white box-size input-reset ba h4 w-40 bg-transparent" type="text" name="message" id="message" placeholder='message' value={state.message} onChange={handleChange} required></textarea>
+                            <textarea className="b white box-size input-reset ba h4 w-60 bg-transparent" type="text" name="message" id="message" placeholder='message' value={state.message} onChange={handleChange} required></textarea>
                         </div>
                     </fieldset>
                     <div className="mt3"><input className="b w4 h3 ph3 pv2 input-reset ba b--white bg-transparent white grow pointer f4" type="submit" value={status}></input></div>
