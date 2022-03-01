@@ -4,8 +4,9 @@
 .card {
   border: 1px solid white;
   border-radius: 10px;
-  width: 30vw;
-  height: 50vh
+  width: 50%;
+  height: auto;
+  margin: 15px
 }
 
 .code {

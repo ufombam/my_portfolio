@@ -24,11 +24,11 @@ const Home = forwardRef(({ toAbout, toProjects, toBlog, toContact },ref)  => {
         </nav>
     </header>
     <div ref={ref} className='App-header center'>
-    <div className='h3'></div>
-      <article className="card shadow-5 grow center  br3 pa3 pa4-ns mv3 ">
+    <div className='h2'></div>
+      <article className="card grow" onClick={changeImage}>
         <div className="tc">
-          <img onMouseOver={changeImage} id='myPic' alt='my_photo' src={`${pic2}`} className="br-100 h-75 w5 dib ba b--black-05 pa2" title="Moses Ufomba"></img><br />
-          <h1 className="f2 mb2">Ufomba Moses</h1><br></br>
+          <img onMouseOver={changeImage} id='myPic' alt='my_photo' src={`${pic2}`} className="br-100 h-50 w-50 dib ba b--black-05 pa2" title="Moses Ufomba"></img><br />
+          <h1 className="f3 mb2">Ufomba Moses</h1><br></br>
           <h2 className="f4 fw3 white mt0">Fullstack Developer</h2>
         </div>
       </article>
