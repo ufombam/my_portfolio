@@ -15,7 +15,7 @@ const Contact = forwardRef(({ x }, ref) => {
     const handleChange = e =>
         setState({...state, [e.target.name]: e.target.value })
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
         //e.preventDefault();
         setStatus("Sending...")
         // const { name, email, message } = e.target.elements;
@@ -24,7 +24,7 @@ const Contact = forwardRef(({ x }, ref) => {
         //     email: email.value,
         //     message: message.value
         // }
-        fetch("/", {
+        await fetch("/", {
             method: "POST",
             headers: { "Content-Type": "application/x-www-form-urlencoded" },
             body: encode({ "form-name": "contact", ...state })
