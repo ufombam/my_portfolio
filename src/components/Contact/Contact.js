@@ -4,45 +4,46 @@ import './Contact.css';
 
 const Contact = forwardRef(({ x }, ref) => {
     const [status, setStatus] = useState("Submit");
+    const [state, setState] = useState({name: '', email: '', message: '' })
+    
+    const encode = (data) => {
+        return Object.keys(data)
+            .map(key => encodeURIComponent(key) + "=" + encodeURIComponent(data[key]))
+            .join("&");
+    }
+    
+    const handleChange = e =>
+        setState({...state, [e.target.name]: e.target.value })
 
     const handleSubmit = async (e) => {
-        e.preventDefault();
+        //e.preventDefault();
         setStatus("Sending...")
-        const { name, email, message } = e.target.elements;
-        let details = {
-            name: name.value,
-            email: email.value,
-            message: message.value
-        }
-
-        let result;
-        try {
-            const response = await fetch('http://localhost:5000/contact', {
-                method: 'POST',
-                headers: {
-                    'Accept': 'application/json',
-                    'Content-Type': 'application/json',
-                }, body: JSON.stringify(details)
+        // const { name, email, message } = e.target.elements;
+        // let details = {
+        //     name: name.value,
+        //     email: email.value,
+        //     message: message.value
+        // }
+        fetch("/", {
+            method: "POST",
+            headers: { "Content-Type": "application/x-www-form-urlencoded" },
+            body: encode({ "form-name": "contact", ...state })
             })
-            e.target.reset();
-            setStatus("Submit");
-            if (response.ok) {
-                result = await response.json();
-                alert(result.status);
-            } else {
-                throw new Error()
-            }
-        } catch (err) {
-            console.log(err)
-        }
-    }
+            .then(() => {
+                setStatus("Submit")
+                alert("Success!")
+            })
+            .catch(error => alert(error));
+            
+            e.preventDefault();
+        };
 
     return (
         <div className='container' ref={ref}>
             <div className='h3'></div>
             <article className="pa4 black-80 tc">
                 <h2 className='fw8 white'>Let's Connect</h2>
-                <form onSubmit={handleSubmit} action="#" method="POST" acceptCharset="utf-8">
+                <form onSubmit={handleSubmit} action="/confirmation-page" method="POST" acceptCharset="utf-8">
                 <input 
                     type='hidden'
                     name='form-name'
@@ -50,15 +51,15 @@ const Contact = forwardRef(({ x }, ref) => {
                     <fieldset id="contact" className="ba b--transparent ph0 mh0">
                         <div className="mt3">
                             <label className="db f1 white fw4 lh-copy f6" htmlFor="name">Name</label>
-                            <input className="pa2 input-reset ba bg-transparent white w-40" type="text" name="name" id="name" placeholder='Chris Morgan' required></input>
+                            <input className="pa2 input-reset ba bg-transparent white w-40" type="text" onChange={handleChange} name="name" id="name" value={state.name} placeholder='Chris Morgan' required></input>
                         </div>
                         <div className="mt3">
                             <label className="db f1 white fw4 lh-copy f6" htmlFor="email">Email address</label>
-                            <input className="pa2 input-reset ba bg-transparent white w-40" type="email" name="email" id="email" placeholder='chris@xmail.com' required></input>
+                            <input className="pa2 input-reset ba bg-transparent white w-40" type="email" name="email" id="email" placeholder='chris@xmail.com' value={state.email} onChange={handleChange} required></input>
                         </div>
                         <div className="mt3">
                             <label className="db b white fw4 lh-copy f6" htmlFor="message">Message</label>
-                            <textarea className="b white box-size input-reset ba h4 w-40 bg-transparent" type="text" name="message" id="message" placeholder='message' required></textarea>
+                            <textarea className="b white box-size input-reset ba h4 w-40 bg-transparent" type="text" name="message" id="message" placeholder='message' value={state.message} onChange={handleChange} required></textarea>
                         </div>
                     </fieldset>
                     <div className="mt3"><input className="b w4 h3 ph3 pv2 input-reset ba b--white bg-transparent white grow pointer f4" type="submit" value={status}></input></div>
