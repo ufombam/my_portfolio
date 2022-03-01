@@ -1,0 +1,25 @@
+.art-container {
+    background-color: #282c34;
+    min-height: 200vh;
+    font-size: calc(10px + 2vmin);
+    color: white;
+}
+h1, h2, h3 h4 {
+        display: inline;
+}
+.row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.tabx {
+    background-color: rgba(124, 121, 128, 0.5);
+    width: 80%;
+    margin: 10px;
+}
+
+.tabx:hover {
+    transform: scale(1.02);
+    transition: transform 0.5s;
+}

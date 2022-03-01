@@ -2,17 +2,6 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
@@ -24,15 +13,25 @@
   color: white;
 }
 
+.btn {
+  display: flex;
+  flex-direction: row;
+}
+
+
+.pg-btn {
+  width: 20vw;
+  height: 7vh;
+  margin: 30px 30px;
+  text-align: center;
+  padding-top: 10px;
+  font-size: 1em;
+  background-color: #393f4e;
+  color: #d2ecf3;
+}
+
+
 .App-link {
   color: #61dafb;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}

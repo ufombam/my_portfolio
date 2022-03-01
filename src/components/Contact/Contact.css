@@ -1,0 +1,14 @@
+.container {
+    background-color: #282c34;
+    height: 100%;
+    font-size: calc(10px + 2vmin);
+    color: white;
+    align-items: center;
+}
+
+.box-size {
+    max-width: 38vw;
+    min-width: 38vw;
+    min-height: 30vh;
+    max-height: 50vh;
+}

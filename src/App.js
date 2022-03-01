@@ -1,23 +1,41 @@
-import logo from './logo.svg';
+import React, { useRef } from 'react';
 import './App.css';
+import Home from './components/Home/Home';
+import About from './components/About/About';
+import Projects from './components/Projects/Projects';
+import Blog from './components/Blog/Blog';
+import Contact from './components/Contact/Contact';
 
-function App() {
+const App = () => {
+  const refAbout = useRef();
+  const toAbout = () => {
+    refAbout.current.scrollIntoView({behavior: 'smooth'})
+  }
+  
+  const refPro = useRef();
+  const toProjects = () => {
+    refPro.current.scrollIntoView({behavior: 'smooth'})
+  }
+
+  const refBlog = useRef();
+  const toBlog = () => {
+    refBlog.current.scrollIntoView({behavior: 'smooth'})
+  }
+
+  const refCont = useRef();
+  const toContact = () => {
+    refCont.current.scrollIntoView({behavior: 'smooth'})
+  }
+
+
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      < Home  toAbout={toAbout} toProjects={toProjects} toBlog={toBlog}toContact={toContact}/>
+      < About  ref={refAbout}/>
+      < Projects ref={refPro}/>
+      < Blog ref={refBlog}/>
+      < Contact ref={refCont}/>
     </div>
   );
 }
