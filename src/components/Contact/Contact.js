@@ -31,7 +31,6 @@ const Contact = forwardRef(({ x }, ref) => {
             })
             .then(() => {
                 setStatus("Submit")
-                alert("Success!")
             })
             .catch(error => alert(error));
             
