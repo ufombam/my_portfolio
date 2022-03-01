@@ -58,7 +58,7 @@ const Contact = forwardRef(({ x }, ref) => {
                         </div>
                         <div className="mt3">
                             <label className="db b white fw4 lh-copy f6" htmlFor="message">Message</label>
-                            <textarea className="b white box-size input-reset ba h4 w-40 bg-transparent" type="text" name="message" id="message" placeholder='---' required></textarea>
+                            <textarea className="b white box-size input-reset ba h4 w-40 bg-transparent" type="text" name="message" id="message" placeholder='message' required></textarea>
                         </div>
                     </fieldset>
                     <div className="mt3"><input className="b w4 h3 ph3 pv2 input-reset ba b--white bg-transparent white grow pointer f4" type="submit" value={status}></input></div>
