@@ -3,7 +3,7 @@ import './App.css';
 import Home from './components/Home/Home';
 import About from './components/About/About';
 import Projects from './components/Projects/Projects';
-import Blog from './components/Blog/Blog';
+//import Blog from './components/Blog/Blog';
 import Contact from './components/Contact/Contact';
 
 const App = () => {
@@ -34,10 +34,12 @@ const App = () => {
       < Home  toAbout={toAbout} toProjects={toProjects} toBlog={toBlog}toContact={toContact}/>
       < About  ref={refAbout}/>
       < Projects ref={refPro}/>
-      < Blog ref={refBlog}/>
+      
       < Contact ref={refCont}/>
     </div>
   );
 }
 
+
+//< Blog ref={refBlog}/>
 export default App;

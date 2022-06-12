@@ -1,62 +1,86 @@
 .prj-container {
-    background-color: #282c34;
-    min-height: 100vh;
-    font-size: calc(10px + 2vmin);
-    color: white;
+  background-color: #282c34;
+  min-height: 100vh;
+  font-size: calc(10px + 2vmin);
+  color: white;
 }
 
-.row {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    width: 100vw
+.prj-container .row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 100vw;
 }
 
-a {
-    text-decoration: none;
-    color: white;
+.prj-container .row a {
+  text-decoration: none;
+  color: white;
 }
 
-.margin {
-    margin-left: 10px;
+.prj-container .row .tab {
+  background-color: rgba(68, 72, 80, 0);
+  width: 50%;
+  margin: 7px;
 }
 
-.tab {
-    background-color: rgb(68, 72, 80, 0);
-    width: 50%;
+.prj-container .row .tab0 {
+  width: 35%;
+  margin: 7px;
+}
+
+.prj-container .row .tab0 .prj-underline {
+  border-bottom: none;
+}
+
+.prj-container .row .tab0 .prj-underline:hover {
+  border-bottom: 1px solid white;
+}
+
+.prj-container .row .tab0:hover {
+  -webkit-transform: scale(1.02);
+          transform: scale(1.02);
+  -webkit-transition: -webkit-transform 0.5s;
+  transition: -webkit-transform 0.5s;
+  transition: transform 0.5s;
+  transition: transform 0.5s, -webkit-transform 0.5s;
+}
+
+@media screen and (max-width: 576px) {
+  .prj-container h2 {
+    font-size: 16px;
+  }
+  .prj-container .row .tab {
+    font-size: 12px;
+  }
+  .prj-container .row .tab0 {
+    width: 40vw;
+    height: 30vh;
+    background-size: 100% 100%;
     margin: 7px;
+  }
 }
 
-.tab0 {
-    
-    background-image: url(./smart_brain_img.png);
-    width: 35%;
+@media screen and (min-width: 577px) and (max-width: 768px) {
+  h2 {
+    font-size: 18px;
+  }
+  .row .tab {
+    font-size: 14px;
+  }
+  .row .tab0 {
+    width: 40vw;
+    height: 30vh;
+    background-size: cover;
     margin: 7px;
+  }
 }
-
-
-.tab0:hover {
-    transform: scale(1.02);
-    transition: transform 0.5s; 
-} 
-
-.tab1 {
-    
-    background-image: url(./robo_app_img.png);
-    width: 35%;
-    margin: 7px;
-}
-
-
-.tab1:hover {
-    transform: scale(1.02);
-    transition: transform 0.5s; 
-}
-.prj-underline {
-    border-bottom: none;
-}
-
-.prj-underline:hover {
-    border-bottom: 1px solid white;
-}
+/*# sourceMappingURL=Projects.css.map */
