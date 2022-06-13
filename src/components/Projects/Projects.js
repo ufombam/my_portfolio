@@ -11,7 +11,7 @@ const Projects = forwardRef((props,ref) => {
             title: 'Farm Inventory ⭐⭐',
             description: 'A poultry farm manager. Managing a poultry farm should be hazzle free! Track your expenditure, income, use analytical tools to know your financial stand at any time. Its easy to use',
             tools: 'React, NodeJS, Express, Knex, PostgresSQL, bootstrap',
-            github: 'https://github.com/ufombam/farm_inventory',
+            github: 'https://github.com/ufombam/farm_inventory_app',
             liveapp: 'https://ubird-ng.herokuapp.com',
             image: inventory
         },
