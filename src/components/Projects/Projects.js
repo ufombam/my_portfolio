@@ -3,7 +3,7 @@ import './Projects.css';
 import robo from './robo_app_img.png';
 import smart from './smart_brain_img.png';
 import inventory from './farm_inventory.png';
-import fight from './fighting_game';
+import fight from './fighting_game.png';
 
 const Projects = forwardRef((props,ref) => {
     const projects = [
