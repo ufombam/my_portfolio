@@ -3,6 +3,7 @@ import './Projects.css';
 import robo from './robo_app_img.png';
 import smart from './smart_brain_img.png';
 import inventory from './farm_inventory.png';
+import fight from './fighting_game';
 
 const Projects = forwardRef((props,ref) => {
     const projects = [
@@ -32,7 +33,17 @@ const Projects = forwardRef((props,ref) => {
             github: 'https://github.com/ufombam/myrobo',
             liveapp: 'https://ufombam.github.io/myrobo/',
             image: robo
+        },
+        {
+            id: 3,
+            title: 'Fighting Game',
+            description: 'Javascript fighting game',
+            tools: 'Javascript, HTML, CSS, gsap',
+            github: 'https://github.com/ufombam/fighting_game',
+            liveapp: 'https://my-fighting-game.netlify.app/',
+            image: fight
         }
+
     ]
 
     return (

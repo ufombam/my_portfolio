@@ -33,8 +33,11 @@ $desktop-min: 1200px;
         }
 
         .tab0 {
-            width: 35%;
+            width: 45%;
+            height: 30%;
             margin: 7px;
+            background-position: center;
+            background-size: 50% 50%;
             
             .prj-underline {
                 border-bottom: none;
