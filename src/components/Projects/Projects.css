@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 .prj-container {
   background-color: #282c34;
   min-height: 100vh;
@@ -17,15 +21,16 @@
 }
 .prj-container .row .tab {
   background-color: rgba(68, 72, 80, 0);
-  width: 50%;
+  width: 35%;
   margin: 7px;
 }
 .prj-container .row .tab0 {
-  width: 45%;
+  width: 60%;
   height: 30%;
   margin: 7px;
-  background-position: center;
-  background-size: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border: 2px solid rgba(255, 255, 255, 0.363);
 }
 .prj-container .row .tab0 .prj-underline {
   border-bottom: none;
@@ -42,14 +47,25 @@
   .prj-container h2 {
     font-size: 16px;
   }
+  .prj-container .row {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100vw;
+  }
   .prj-container .row .tab {
+    width: 90vw;
     font-size: 13px;
   }
   .prj-container .row .tab0 {
-    width: 40vw;
+    width: 90vw;
     height: 30vh;
     background-size: 100% 100%;
     margin: 7px;
+  }
+  .prj-container .row .tab0 .tab-child {
+    height: inherit;
   }
 }
 @media screen and (min-width: 577px) and (max-width: 768px) {
