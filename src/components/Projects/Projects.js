@@ -13,7 +13,7 @@ const Projects = forwardRef((props,ref) => {
             description: 'A poultry farm manager. Managing a poultry farm should be hazzle free! Track your expenditure, income, use analytical tools to know your financial stand at any time. Its easy to use',
             tools: 'React, NodeJS, Express, Knex, PostgresSQL, bootstrap',
             github: 'https://github.com/ufombam/farm_inventory_app',
-            liveapp: 'https://ubird-ng.herokuapp.com',
+            liveapp: 'https://majestic-conkies-cd1bd9.netlify.app',
             image: inventory
         },
         {
@@ -22,7 +22,7 @@ const Projects = forwardRef((props,ref) => {
             description: 'This App detects a face on any image link given to it. This app uses the face-detection model API to do this detection. It is very useful in security surveillance systems, KYC, clock-in apps etc.',
             tools: 'React, NodeJS, Express, Knex, Clarifiai API',
             github: 'https://github.com/ufombam/facerecognitionapp',
-            liveapp: 'https://smart-face-detect.herokuapp.com/',
+            liveapp: 'https://tourmaline-frangollo-155da4.netlify.app/',
             image: smart
         },
         {
