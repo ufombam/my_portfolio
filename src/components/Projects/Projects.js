@@ -19,7 +19,7 @@ const Projects = forwardRef((props,ref) => {
         },
         {
             id: 2,
-            title: 'Electio Monitor UI ⭐⭐',
+            title: 'Election Monitor UI ⭐⭐',
             description: 'A Dynamic website to display news events and monitor election Process',
             tools: 'HTML, CSS, Javascript, bootstrap, several other FE libraries',
             github: 'https://github.com/ufombam/ElectionUI',
