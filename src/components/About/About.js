@@ -16,9 +16,10 @@ const About = forwardRef((props,ref) => {
             <div className="abt-body margin" >
                 <div className='feat guage3 dim shadow-5'><h3>HTML</h3></div>
                 <div className='feat guage2 dim shadow-5'><h3>CSS</h3></div>
-                <div className='feat guage2 dim shadow-5'><h3>Javasript</h3></div>
+                <div className='feat guage3 dim shadow-5'><h3>Javasript</h3></div>
                 <div className='feat guage3 dim shadow-5'><h3>React</h3></div>
                 <div className='feat guage3 dim shadow-5'><h3>PostgresSQL</h3></div>
+                <div className='feat guage2 dim shadow-5'><h3>MongoDB</h3></div>
                 <div className='feat guage2 dim shadow-5'><h3>Express</h3></div>
                 <div className='feat guage3 dim shadow-5'><h3>NodeJS</h3></div>
             </div>
