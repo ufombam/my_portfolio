@@ -4,6 +4,7 @@ import robo from './robo_app_img.png';
 import smart from './smart_brain_img.png';
 import inventory from './farm_inventory.png';
 import fight from './fighting_game.png';
+import election from './election_ui.png';
 
 const Projects = forwardRef((props,ref) => {
     const projects = [
@@ -18,6 +19,15 @@ const Projects = forwardRef((props,ref) => {
         },
         {
             id: 2,
+            title: 'Electio Monitor UI ⭐⭐',
+            description: 'A Dynamic website to display news events and monitor election Process',
+            tools: 'HTML, CSS, Javascript, bootstrap, several other FE libraries',
+            github: 'https://github.com/ufombam/ElectionUI',
+            liveapp: 'https://election-ui.netlify.app',
+            image: election
+        },
+        {
+            id: 3,
             title: 'Smart Brain',
             description: 'This App detects a face on any image link given to it. This app uses the face-detection model API to do this detection. It is very useful in security surveillance systems, KYC, clock-in apps etc.',
             tools: 'React, NodeJS, Express, Knex, Clarifiai API',
@@ -26,7 +36,7 @@ const Projects = forwardRef((props,ref) => {
             image: smart
         },
         {
-            id: 3,
+            id: 4,
             title: 'Robo Friends',
             description: 'A simple React search component. #APIconsume',
             tools: 'React, NodeJS',
@@ -35,7 +45,7 @@ const Projects = forwardRef((props,ref) => {
             image: robo
         },
         {
-            id: 3,
+            id: 5,
             title: 'Fighting Game',
             description: 'Javascript fighting game',
             tools: 'Javascript, HTML, CSS, gsap',
