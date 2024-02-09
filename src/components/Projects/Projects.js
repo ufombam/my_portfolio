@@ -11,7 +11,7 @@ const Projects = forwardRef((props,ref) => {
     const projects = [
         {
             id: 1,
-            title: 'Vester AI ⭐⭐⭐',
+            title: 'Vester AI',
             description: 'Vester AI Onboarding Platform for onboarding Startups for AI assessment',
             tools: 'Typescript, HTML, CSS, Material UI',
             github: 'https://github.com/ufombam/vidare-vester-ai',
