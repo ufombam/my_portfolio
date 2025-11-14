@@ -1,11 +1,11 @@
 import React, { forwardRef } from 'react';
 import './Projects.css';
-import robo from './robo_app_img.png';
-import smart from './smart_brain_img.png';
-import inventory from './farm_inventory.png';
-import fight from './fighting_game.png';
-import election from './election_ui.png';
-import vester from './vester-ai.png';
+import robo from './img/robo_app_img.png';
+import smart from './img/smart_brain_img.png';
+import inventory from './img/farm_inventory.png';
+import fight from './img/fighting_game.png';
+import election from './img/election_ui.png';
+import vester from './img/vester-ai.png';
 import dashboard from './img/dashboard.png';
 
 const Projects = forwardRef((props,ref) => {
