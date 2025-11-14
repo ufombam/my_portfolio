@@ -6,11 +6,21 @@ import inventory from './farm_inventory.png';
 import fight from './fighting_game.png';
 import election from './election_ui.png';
 import vester from './vester-ai.png';
+import dashboard from './img/dashboard.png';
 
 const Projects = forwardRef((props,ref) => {
     const projects = [
         {
             id: 1,
+            title: 'Modern Helthcare Dashboard ⭐⭐⭐',
+            description: 'Modern Dashboard for Healthcare Patient Management System',
+            tools: 'Typescript, Material UI, Node, Express, Rest API',
+            github: 'https://github.com/ufombam/dashboard_simple',
+            liveapp: 'https://sim-dashboard.netlify.app/',
+            image: dashboard
+        },
+        {
+            id: 2,
             title: 'Vester AI',
             description: 'Vester AI Onboarding Platform for onboarding Startups for AI assessment',
             tools: 'Typescript, HTML, CSS, Material UI',
@@ -19,7 +29,7 @@ const Projects = forwardRef((props,ref) => {
             image: vester
         },
         {
-            id: 2,
+            id: 3,
             title: 'Farm Inventory ⭐⭐⭐',
             description: 'A poultry farm manager. Managing a poultry farm should be hazzle free! Track your expenditure, income, use analytical tools to know your financial stand at any time. Its easy to use',
             tools: 'React, NodeJS, Express, Knex, PostgresSQL, bootstrap',
@@ -28,7 +38,7 @@ const Projects = forwardRef((props,ref) => {
             image: inventory
         },
         {
-            id: 3,
+            id: 4,
             title: 'Election Monitor UI ⭐⭐',
             description: 'A Dynamic website to display news events and monitor election Process',
             tools: 'HTML, CSS, Javascript, bootstrap, several other FE libraries',
@@ -37,7 +47,7 @@ const Projects = forwardRef((props,ref) => {
             image: election
         },
         {
-            id: 4,
+            id: 5,
             title: 'Smart Brain',
             description: 'This App detects a face on any image link given to it. This app uses the face-detection model API to do this detection. It is very useful in security surveillance systems, KYC, clock-in apps etc.',
             tools: 'React, NodeJS, Express, Knex, Clarifiai API',
@@ -46,7 +56,7 @@ const Projects = forwardRef((props,ref) => {
             image: smart
         },
         {
-            id: 5,
+            id: 6,
             title: 'Robo Friends',
             description: 'A simple React search component. #APIconsume',
             tools: 'React, NodeJS',
@@ -55,7 +65,7 @@ const Projects = forwardRef((props,ref) => {
             image: robo
         },
         {
-            id: 6,
+            id: 7,
             title: 'Fighting Game',
             description: 'Javascript fighting game',
             tools: 'Javascript, HTML, CSS, gsap',
