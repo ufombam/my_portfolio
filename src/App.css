@@ -1,37 +1,4 @@
-.App {
-  text-align: center;
-}
-
-.App-header {
-  background-color: #282c34;
+#root, .App {
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  background: var(--bg);
 }
-
-.btn {
-  display: flex;
-  flex-direction: row;
-}
-
-
-.pg-btn {
-  width: 20vw;
-  height: 7vh;
-  margin: 30px 30px;
-  text-align: center;
-  padding-top: 10px;
-  font-size: 1em;
-  background-color: #393f4e;
-  color: #d2ecf3;
-}
-
-
-.App-link {
-  color: #61dafb;
-}
-

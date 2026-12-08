@@ -1,41 +1,99 @@
-import React, { forwardRef } from 'react';
+import React, { useState, useEffect, forwardRef } from 'react';
 import './Home.css';
-import pic1 from './pic1.jpg';
-import pic2 from './pic2.jpg';
 
-const Home = forwardRef(({ toAbout, toProjects, toBlog, toContact },ref)  => {
+const TITLE = 'Full-Stack Engineer · Linux Systems · Data Engineer';
 
-  const changeImage = () => {
-    const image = document.getElementById('myPic');
-    image.src = pic1;
-    setTimeout(()=>{
-    image.src = pic2
-    }, 3000)
-  }
+const Home = forwardRef(({ toAbout, toProjects, toBlog, toContact }, ref) => {
+  const [typed, setTyped] = useState('');
+  const [done, setDone] = useState(false);
+
+  useEffect(() => {
+    let i = 0;
+    const id = setInterval(() => {
+      i++;
+      setTyped(TITLE.slice(0, i));
+      if (i >= TITLE.length) { clearInterval(id); setDone(true); }
+    }, 42);
+    return () => clearInterval(id);
+  }, []);
 
   return (
     <>
-    <header className="z-999 fixed ph3 pv3 pv4-ns ph4-m ph5-l " style={{background: 'rgb(40, 44, 52, 0.7)'}}>
-        <nav className="App btn code ttu tracked">
-          <button className='pg-btn pointer dim' onClick={toAbout}><code>About me</code></button>
-          <button className='pg-btn pointer dim' onClick={toProjects}><code>Projects</code></button>
-          <button className='pg-btn pointer dim' onClick={toBlog}><code>Articles</code></button>
-          <button className='pg-btn pointer dim' onClick={toContact}><code>Contact me</code></button>
-        </nav>
-    </header>
-    <div ref={ref} className='App-header center'>
-    <div className='h2'></div>
-      <article className="card grow" onClick={changeImage}>
-        <div className="tc">
-          <img onMouseOver={changeImage} id='myPic' alt='my_photo' src={`${pic2}`} className="br-100 h-50 w-50 dib ba b--black-05 pa2" title="Moses Ufomba"></img><br />
-          <h1 className="f3 mb2">Ufomba Moses</h1><br></br>
-          <h2 className="f4 fw3 white mt0">Fullstack Developer</h2>
+      <header className="term-nav">
+        <div className="nav-prompt pline">
+          <span className="p-user">ufombam</span>
+          <span className="p-at">@</span>
+          <span className="p-host">portfolio</span>
+          <span className="p-colon">:</span>
+          <span className="p-path">~</span>
+          <span className="p-dollar">$</span>
         </div>
-      </article>
-        <a onClick={toContact} className="App f9 link dim br-pill ba ph3 pv2 mb2 dib white w-50 grow h2.5" href="#0">Get in touch</a>
-    </div>
+        <nav className="nav-links">
+          <button className="nav-btn" onClick={toAbout}>cd about/</button>
+          <button className="nav-btn" onClick={toProjects}>cd projects/</button>
+          <button className="nav-btn" onClick={toBlog}>cd articles/</button>
+          <button className="nav-btn" onClick={toContact}>./contact.sh</button>
+        </nav>
+      </header>
+
+      <section className="hero-section" ref={ref}>
+        <div className="term-win hero-window">
+          <div className="term-win-bar">
+            <div className="term-dots">
+              <span className="dot dot-r"></span>
+              <span className="dot dot-y"></span>
+              <span className="dot dot-g"></span>
+            </div>
+            <span className="term-win-title">ufombam@portfolio: ~</span>
+          </div>
+          <div className="hero-body">
+            <div className="pline">
+              <span className="p-user">ufombam</span><span className="p-at">@</span>
+              <span className="p-host">portfolio</span><span className="p-colon">:</span>
+              <span className="p-path">~</span><span className="p-dollar">$</span>
+              <span className="p-cmd"> whoami</span>
+            </div>
+            <div className="term-out">
+              <div className="hero-name">Ufomba Moses</div>
+            </div>
+
+            <div className="pline">
+              <span className="p-user">ufombam</span><span className="p-at">@</span>
+              <span className="p-host">portfolio</span><span className="p-colon">:</span>
+              <span className="p-path">~</span><span className="p-dollar">$</span>
+              <span className="p-cmd"> cat title.txt</span>
+            </div>
+            <div className="term-out hero-typewriter">
+              {typed}{!done && <span className="cursor"></span>}
+            </div>
+
+            <div className="pline">
+              <span className="p-user">ufombam</span><span className="p-at">@</span>
+              <span className="p-host">portfolio</span><span className="p-colon">:</span>
+              <span className="p-path">~</span><span className="p-dollar">$</span>
+              <span className="p-cmd"> ls -1 ./</span>
+            </div>
+            <div className="term-out">
+              <div className="hero-ls">
+                <button className="ls-dir" onClick={toAbout}>about/</button>
+                <button className="ls-dir" onClick={toProjects}>projects/</button>
+                <button className="ls-dir" onClick={toBlog}>articles/</button>
+                <button className="ls-dir" onClick={toContact}>contact/</button>
+              </div>
+            </div>
+
+            <div className="pline">
+              <span className="p-user">ufombam</span><span className="p-at">@</span>
+              <span className="p-host">portfolio</span><span className="p-colon">:</span>
+              <span className="p-path">~</span><span className="p-dollar">$</span>
+              <span className="cursor"></span>
+            </div>
+          </div>
+        </div>
+        <button className="cta-btn" onClick={toContact}>$ ./contact.sh</button>
+      </section>
     </>
   );
-})
+});
 
 export default Home;
