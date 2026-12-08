@@ -5,7 +5,7 @@
   left: 0;
   right: 0;
   z-index: 999;
-  background: rgba(10,14,10,0.92);
+  background: rgba(44,0,30,0.92);
   border-bottom: 1px solid var(--border-bright);
   backdrop-filter: blur(8px);
   display: flex;
@@ -43,7 +43,7 @@
   background: var(--green-dim);
   border-color: var(--green);
   color: var(--green-bright);
-  box-shadow: 0 0 8px rgba(0,255,65,0.3);
+  box-shadow: 0 0 8px rgba(233,84,32,0.3);
 }
 
 /* HERO */
@@ -67,8 +67,8 @@
     0deg,
     transparent,
     transparent 2px,
-    rgba(0,255,65,0.015) 2px,
-    rgba(0,255,65,0.015) 4px
+    rgba(233,84,32,0.015) 2px,
+    rgba(233,84,32,0.015) 4px
   );
   pointer-events: none;
 }
@@ -92,7 +92,7 @@
   color: var(--green-bright);
   letter-spacing: 0.04em;
   margin: 2px 0 0 0;
-  text-shadow: 0 0 20px rgba(57,255,20,0.4);
+  text-shadow: 0 0 20px rgba(233,84,32,0.4);
 }
 
 .hero-typewriter {
@@ -122,7 +122,7 @@
 
 .ls-dir:hover {
   color: var(--green-bright);
-  text-shadow: 0 0 8px rgba(57,255,20,0.5);
+  text-shadow: 0 0 8px rgba(233,84,32,0.5);
 }
 
 .cta-btn {
@@ -137,12 +137,12 @@
   letter-spacing: 0.05em;
   font-weight: 700;
   transition: all 0.15s;
-  box-shadow: 0 0 12px rgba(0,255,65,0.4);
+  box-shadow: 0 0 12px rgba(233,84,32,0.4);
 }
 
 .cta-btn:hover {
   background: var(--green-bright);
-  box-shadow: 0 0 24px rgba(57,255,20,0.6);
+  box-shadow: 0 0 24px rgba(233,84,32,0.6);
   transform: translateY(-1px);
 }
 

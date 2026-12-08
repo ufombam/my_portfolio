@@ -1,23 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
 :root {
-  --bg: #0a0e0a;
-  --bg-surface: #0d160d;
-  --bg-elevated: #162016;
-  --bg-card: #0f1a0f;
-  --green: #00ff41;
-  --green-bright: #39ff14;
-  --green-muted: #4caf50;
-  --green-dim: #2d5a2d;
-  --text: #b8d4b8;
-  --text-dim: #5a7a5a;
-  --amber: #ffd700;
-  --red: #ff5555;
-  --cyan: #8be9fd;
-  --purple: #bd93f9;
-  --pink: #ff79c6;
-  --border: #1a3a1a;
-  --border-bright: #2a5a2a;
+  --bg: #2C001E;
+  --bg-surface: #300A24;
+  --bg-elevated: #3D0A30;
+  --bg-card: #38012A;
+  --green: #E95420;
+  --green-bright: #FF6534;
+  --green-muted: #C34113;
+  --green-dim: #5C1E0A;
+  --text: #EEEEEC;
+  --text-dim: #AEA79F;
+  --amber: #EFB73E;
+  --red: #CC0000;
+  --cyan: #34E2E2;
+  --purple: #AD7FA8;
+  --pink: #CF5300;
+  --border: #3D0A30;
+  --border-bright: #5E2750;
 }
 
 * {
@@ -37,7 +37,7 @@ html {
 
 body {
   background-color: var(--bg);
-  font-family: 'JetBrains Mono', 'Fira Code', 'Source Code Pro', Consolas, 'Courier New', monospace;
+  font-family: 'Ubuntu Mono', 'Courier New', monospace;
   color: var(--text);
   -webkit-font-smoothing: antialiased;
   line-height: 1.6;
@@ -84,7 +84,7 @@ a:hover {
   border: 1px solid var(--border-bright);
   border-radius: 6px;
   overflow: hidden;
-  box-shadow: 0 0 24px rgba(0,255,65,0.08);
+  box-shadow: 0 0 24px rgba(233,84,32,0.08);
 }
 
 .term-win-bar {
@@ -114,7 +114,7 @@ a:hover {
 
 /* Prompt line */
 .pline { display: flex; align-items: baseline; gap: 6px; margin-bottom: 4px; flex-wrap: wrap; }
-.p-user { color: #50fa7b; }
+.p-user { color: #8AE234; }
 .p-at { color: var(--text-dim); }
 .p-host { color: var(--cyan); }
 .p-colon { color: var(--text-dim); }
