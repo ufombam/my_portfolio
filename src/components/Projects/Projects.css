@@ -70,7 +70,7 @@
   border-color: var(--green);
   color: var(--green-bright);
   text-decoration: none;
-  box-shadow: 0 0 8px rgba(233,84,32,0.3);
+  box-shadow: 0 0 8px rgba(0,255,65,0.3);
 }
 
 .prj-preview {
@@ -86,12 +86,12 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(44,0,30,0.5);
+  background: rgba(10,14,10,0.5);
   transition: background 0.3s;
 }
 
 .prj-card:hover .prj-preview::after {
-  background: rgba(44,0,30,0.2);
+  background: rgba(10,14,10,0.2);
 }
 
 .cmd-line {
